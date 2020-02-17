@@ -1,2 +1,6 @@
 CarController
-This is the master script 
+
+_Mass_ The mass of the complete vehicle in kg, **default:** 1200, assigned to the rigid body by this script.
+
+_CoG_ The location of the centre of gravity in the vehicle coordinate system
+
