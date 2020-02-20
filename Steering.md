@@ -1,7 +1,19 @@
 ## Editor Parameters
 _SteerLock_ The maximum angle that the front wheels may be turned.
 
-_CoG_ The location of the centre of gravity in the [Vehicle Coordinate System](https://github.com/AlTheSlacker/UnityCar/wiki/Vehicle-Coordinate-System) measured in metres.
+_SteerReturnLow_ The degrees per second that the wheels return to 0 degrees deflection when no steering input is received at low speed.
+
+_SteerReturnHigh_ The degrees per second that the wheels return to 0 degrees deflection when no steering input is received at high speed.
+
+_SteerAdjustLow_ The degrees per second that the wheels rotate when steering input is received at low speed.
+
+_SteerAdjustHigh_ The degrees per second that the wheels rotate when steering input is received at high speed.
+
+_HighVel_ Defines what is high speed for the functions described above.
+
+_SteerAssist_ If true it prevents excessive steering angle being applied when the wheels are already slipping, very helpful for keyboard play. Does not interfere with opposite lock application for skid recovery.
+
+_MaxSlip_ The limit in degrees at which SteerAssist becomes active.
 
 ## Description
 The steering system works by gradually increasing the steering angle when requested and gradually returning the wheels to zero steering angle when no input is received. The rate of change of steering angle can also be adjusted depending on the speed of the car. By playing with these parameters, you can completely change the responsiveness and drivability of the car. 
