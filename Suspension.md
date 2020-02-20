@@ -1,1 +1,12 @@
 ## Editor Parameters
+Just the front parameters are mentioned here for brevity, units defined here to help reduce confusion.
+
+_SuspDisplacementRangeFront_ This is the range of suspension travel from full droop (aka jounce) to full bump (units: m).
+
+_SuspStiffnessFront_ This is the wheel rate (units: N/m). Not to be confused with spring rates for your real world suspension springs.
+
+_suspDamperFront_ The wheel damping rate (units: Ns/m). Not to be confused with damper rates for your real world suspension dampers.
+
+_fARBe_ The front anti-rollbar (aka sway bar) efficiency. This is the percentage of load transfer that will be applied by the ARB.
+
+_frontBumperFAxleDistance_ The distance from the origin of the 
