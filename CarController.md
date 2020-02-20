@@ -1,5 +1,3 @@
-# CarController
-
 ## Public Parameters
 _Mass_ The mass of the complete vehicle in kg, assigned to the rigid body by this script.
 
