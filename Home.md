@@ -2,4 +2,4 @@ This wiki explains how four wheeled cars work in Unity using only standard Unity
 
 The Unity car consists of several scripts:
 
-CarController
+[CarController](https://github.com/AlTheSlacker/UnityCar/wiki/CarController)
