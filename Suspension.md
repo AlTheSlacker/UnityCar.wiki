@@ -12,3 +12,7 @@ _fARBe_ The front anti-rollbar (aka sway bar) efficiency. This is the percentage
 _frontBumperFAxleDistance_ The longitudinal distance from the origin of the [vehicle coordinate system](https://github.com/AlTheSlacker/UnityCar/wiki/Vehicle-Coordinate-System) to the front axle line. (units: m).
 
 _TrackFront_ The distance between the front wheel centre lines (units: m).
+
+_rollingRadiusFront_ The distance from the wheel centre to the ground-plane, including tyre compression (units: m).
+
+
