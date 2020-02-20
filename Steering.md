@@ -1,5 +1,5 @@
 ## Editor Parameters
-_Mass_ The mass of the complete vehicle in kg, assigned to the rigid body by this script.
+_SteerLock_ The maximum angle that the front wheels may be turned.
 
 _CoG_ The location of the centre of gravity in the [Vehicle Coordinate System](https://github.com/AlTheSlacker/UnityCar/wiki/Vehicle-Coordinate-System) measured in metres.
 
