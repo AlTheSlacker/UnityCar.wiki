@@ -1,3 +1,8 @@
+## Editor Parameters
+_Mass_ The mass of the complete vehicle in kg, assigned to the rigid body by this script.
+
+_CoG_ The location of the centre of gravity in the [Vehicle Coordinate System](https://github.com/AlTheSlacker/UnityCar/wiki/Vehicle-Coordinate-System) measured in metres.
+
 ## Description
 The steering system works by gradually increasing the steering angle when requested and gradually returning the wheels to zero steering angle when no input is received. The rate of change of steering angle can also be adjusted depending on the speed of the car. By playing with these parameters, you can completely change the responsiveness and drivability of the car. 
 
