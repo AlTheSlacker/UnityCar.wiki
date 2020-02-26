@@ -5,3 +5,5 @@ The Unity car consists of several scripts:
 [CarController](https://github.com/AlTheSlacker/UnityCar/wiki/CarController)
 
 [Steering](https://github.com/AlTheSlacker/UnityCar/wiki/Steering)
+
+[Suspension](https://github.com/AlTheSlacker/UnityCar/wiki/Suspension)
