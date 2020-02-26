@@ -1,4 +1,4 @@
-This wiki explains how four wheeled cars work in Unity using only standard Unity components (including Unity wheel colliders). The purpose of this study is to understand how real world car dynamics parameters could be implemented directly into Unity car models to generate realistic car behaviour within an acceptable game development environment.
+This wiki explains how four wheeled cars work in Unity using only standard Unity components (including the Unity exposure of the Nvidia wheel colliders). The purpose of this study is to understand how real world car dynamics parameters could be implemented directly into Unity car models to generate realistic car behaviour within an acceptable game development environment.
 
 The Unity car consists of several scripts:
 
