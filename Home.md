@@ -15,3 +15,5 @@ The Unity car consists of several scripts:
 [Suspension](https://github.com/AlTheSlacker/UnityCar/wiki/Suspension)
 
 [Transmission](https://github.com/AlTheSlacker/UnityCar/wiki/Transmission)
+
+[Tyres](https://github.com/AlTheSlacker/UnityCar/wiki/Tyres)
