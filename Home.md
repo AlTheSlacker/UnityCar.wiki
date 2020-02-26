@@ -6,6 +6,8 @@ The Unity car consists of several scripts:
 
 [Aerodynamics](https://github.com/AlTheSlacker/UnityCar/wiki/Aerodynamics)
 
+[Brakes](https://github.com/AlTheSlacker/UnityCar/wiki/Brakes)
+
 [Steering](https://github.com/AlTheSlacker/UnityCar/wiki/Steering)
 
 [Suspension](https://github.com/AlTheSlacker/UnityCar/wiki/Suspension)
