@@ -15,7 +15,7 @@ _trackFront_ The distance between the front wheel centre lines (units: m).
 
 _rollingRadiusFront_ The distance from the wheel centre to the ground-plane, including tyre compression (units: m).
 
-_unsprungMassFront_ This is the mass directly referenced by the wheel collider - not all that it seems, so read the notes on [Wheel Colliders](https://github.com/AlTheSlacker/UnityCar/wiki/Wheel-Collider) (units: kg). TLDR; Leave it at 20kg.
+_unsprungMassFront_ This is the mass directly referenced by the wheel collider - not all that it seems, so read the notes on [Wheel Colliders](https://github.com/AlTheSlacker/UnityCar/wiki/Wheel-Colliders) (units: kg). TLDR; Leave it at 20kg.
 
 ## Description
 ### Positioning Data
@@ -40,7 +40,7 @@ wheelbase = rearBumperAxleDistance - frontBumperAxleDistance
 trackFront is the transverse distance from the centre-line of the LH front tyre to the centre-line of the RH front tyre (measured in metres). trackRear is the equivalent for the rear wheels.
 
 ### Springs and Dampers
-These are covered in detail in [Wheel Colliders](https://github.com/AlTheSlacker/UnityCar/wiki/Wheel-Collider). I would recommend adding some data logging and trying to focus on small changes to single parameters - the interactions between even these simple models will be difficult to understand by feel.
+These are covered in detail in [Wheel Colliders](https://github.com/AlTheSlacker/UnityCar/wiki/Wheel-Colliders). I would recommend adding some data logging and trying to focus on small changes to single parameters - the interactions between even these simple models will be difficult to understand by feel.
 
 ### Camber, Castor and Toe
 These are not exposed / available via Unity. This also means no sensitivity to suspension geometry.
