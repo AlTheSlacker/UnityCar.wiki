@@ -19,7 +19,7 @@ This mass is not included or added to the car rigid body. It has no influence ov
 Mass causes a problem here: once the wheel begins to slip, motor torque with little or no reaction from the ground causes the wheel to rapidly gain rotational velocity, storing kinetic energy (like a flywheel). When motor torque is then removed, the wheel continues to accelerate the car as the rotating wheel slows down to road speed. The best approach to dealing with this is to use a real world mass, but have some additional script to ensure unrealistic over-revving of the WC does not occur (included here in the form of an over-rev cap on torque).
 
 I did not test the effect of high rotational mass on acceleration, but I assume it will reduce the acceleration response of the car. So I think it is best to just include the wheel-tyre mass in this value.
-Although not used in this script, if you want to directly control WC rpm, then it is useful to know that the WC assumes a uniform distribution of this mass allowing you to use I = ½.m.r2
+Although not used in this script, if you want to directly control WC rpm, then it is useful to know that the WC assumes a uniform distribution of this mass allowing you to use I = ½.m.r^2
 
 Radius: The rolling radius of the tyre. This affects the ride height, traction force at the contact patch and speed as a function of transmission speed. The rolling radius refers to the distance from the ground to the centre of the wheel once tyre compliance (flattening of the contact area) has occurred.
 
