@@ -1,6 +1,6 @@
 ## Editor Parameters
 
-_TyreFriction*_ A scalar for the amount of grip from the tyre.
+_TyreFriction_ A scalar for the amount of grip from the tyre.
 
 ## Description
 The wheel friction curves (WFC) are set in this script. WFCs are your control over the tyre-road forces. Important things to know about WFCs:
