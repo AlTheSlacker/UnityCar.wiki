@@ -7,7 +7,7 @@ The wheel friction curves (WFC) are set in this script. WFCs are your control ov
 
 1) They are used to describe forces versus normalised load. Normalised load is a way of expressing the lateral/transverse force as a % of the vertical force on the tyre.  e.g. a corner weight of 300 kg under 1 g equals 3000 N. You may then use your WFC to deliver 60% of 3000 N (1800 N) at 20% slip. This means that the one tyre model is not dependent upon the mass of your car (this is not the case in the real world where tyres generally perform better when lightly loaded, but it's good enough for this).
 
-2) Longitudinal slip is measured as a percentage of one full rotation.
+2) Longitudinal slip, I believe is an indication of the percentage along the longitudinal friction curve, with 100% indicating it is using the longitudinal force from the 1.0 value of the curve. [This is a correction from a previous statement here where I had assumed it was a % of circumference]
 
 3) Lateral slip is measured in radians from wheel direction. So maximum lateral slip is Pi/2 radians for a 100% lateral slide.
 
